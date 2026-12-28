@@ -60,7 +60,7 @@ prometheus:
     podMonitorSelectorNilUsesHelmValues: false
     probeSelectorNilUsesHelmValues: false
 
-    retention: 30d
+    retention: 10d
     replicas: 1
     shards: 1
     storageSpec:
